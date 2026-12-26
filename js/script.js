@@ -6,7 +6,7 @@ const CATEGORY_META = {
   kotoba_n4:      { label: 'Kotoba N4',      icon: '(言葉)' },
 };
 
-// Menggabungkan data dari file kelompok flashcard terpisah
+// Menggabungkan data dari file kelompok flashcards terpisah
 // (data-pengolah-makanan.js, data-pertanian.js, data-karakter-kanji.js, data-kotoba-n3, data-kotoba-n4)
 
 const DEFAULT_CARDS = {

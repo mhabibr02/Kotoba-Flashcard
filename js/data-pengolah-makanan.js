@@ -1,4 +1,4 @@
-// Data flashcard kelompok: Pengolah Makanan
+// Data flashcards kelompok: Pengolah Makanan
 const DEFAULT_CARDS_PENGOLAH_MAKANAN = [
 { kanji:'飲食料品製造業', furigana:'いんしょくりょうひんせいぞうぎょう', meaning:'Industri Pengolahan Makanan dan Minuman' },
 { kanji:'そう菜', furigana:'そうざい', meaning:'Lauk Pauk/Hidangan Sehari-Hari' },

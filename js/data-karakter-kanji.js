@@ -1,4 +1,4 @@
-// Data flashcard kelompok: Karakter Kanji
+// Data flashcards kelompok: Karakter Kanji
 const DEFAULT_CARDS_KARAKTER_KANJI = [
   { kanji: '日', furigana: 'ひ(hi),び(bi),か(ka),ニチ(nichi),ニ(ni),ジツ(jitsu)', meaning: 'Hari/Matahari' },
   { kanji: '月', furigana: 'つき(tsuki),ゲツ(getsu),ガツ(gatsu)', meaning: 'Bulan' },

@@ -1,4 +1,4 @@
-// Data flashcard kelompok: Pertanian
+// Data flashcards kelompok: Pertanian
 const DEFAULT_CARDS_PERTANIAN = [
   { kanji: '植物', furigana: 'しょくぶつ', meaning: 'Tanaman' },
   { kanji: '花粉', furigana: 'かふん', meaning: 'Serbuk Sari Bunga' },

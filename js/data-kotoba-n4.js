@@ -1,4 +1,4 @@
-// Data flashcard kelompok: Kotoba N4
+// Data flashcards kelompok: Kotoba N4
 const DEFAULT_CARDS_KOTOBA_N4 = [
 { kanji: '⿂', furigana: 'さかな', meaning: 'Ikan' },
 { kanji: '⾁', furigana: 'にく', meaning: 'Daging' },

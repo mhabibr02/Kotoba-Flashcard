@@ -1,4 +1,4 @@
-// Data flashcard kelompok: Kotoba N3
+// Data flashcards kelompok: Kotoba N3
 const DEFAULT_CARDS_KOTOBA_N3 = [
 { kanji: 'キッチン・台所', furigana: 'キッチン・だいどころ', meaning: 'Dapur' },
 { kanji: 'ワイングラス', furigana: 'ワイングラス', meaning: 'Gelas Wine' },
