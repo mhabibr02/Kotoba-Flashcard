@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kanji Flashcard</title>
+<title>Kanji Flashcards</title>
 <link href="img/favicon.jfif" rel="icon">
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700;900&family=Zen+Dots&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
@@ -13,7 +13,7 @@
 
 <div class="container">
   <header>
-    <div class="logo">漢字カード <span>· Flashcard</span></div>
+    <div class="logo">漢字カード <span>· Flashcards</span></div>
     <nav>
       <button class="nav-btn active" onclick="showPage('browse')">🗂️ Browse</button>
       <button class="nav-btn" onclick="showPage('game')">🎮 Game</button>
@@ -25,7 +25,7 @@
   <div id="page-browse" class="page active">
     <div class="section-title">
       <div class="badge" style="background:linear-gradient(135deg,var(--orange),var(--yellow))">🗂️</div>
-      Browse Flashcard
+      Browse Flashcards
       <span style="color:var(--muted);font-size:.85rem;font-weight:400;">Menampilkan Nomor Kartu, Kanji, Furigana &amp; Arti</span>
     </div>
     <div class="category-tabs" id="browse-cat-tabs"></div>
@@ -67,7 +67,7 @@
 
       <!-- RANGE SELECTOR PANEL -->
       <div class="range-panel" id="range-panel">
-        <div class="range-panel-title">&#x1F4CB; Pilih Range Flashcard</div>
+        <div class="range-panel-title">&#x1F4CB; Pilih Range Flashcards</div>
         <div class="range-mode-tabs">
           <button class="range-tab active" id="tab-all" onclick="setRangeMode('all')">&#x1F0CF; Semua Kartu</button>
           <button class="range-tab" id="tab-range" onclick="setRangeMode('range')">&#x1F3AF; Range Tertentu</button>
@@ -168,7 +168,7 @@
 
 <script>document.getElementById('copyright-year').textContent = new Date().getFullYear();</script>
 
-<!-- Data flashcard per kelompok (masing-masing file terpisah) -->
+<!-- Data flashcards per kelompok (masing-masing file terpisah) -->
 <script src="js/data-pengolah-makanan.js"></script>
 <script src="js/data-pertanian.js"></script>
 <script src="js/data-karakter-kanji.js"></script>
